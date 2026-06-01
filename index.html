@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Our Story Begins ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100dvh;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+    color:white;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* Animated Stars */
+.stars{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:0;
+}
+
+.star{
+    position:absolute;
+    width:3px;
+    height:3px;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+    50%{
+        opacity:0.2;
+    }
+}
+
+/* Main Section */
+.hero{
+    min-height:100dvh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 25px;
+    position:relative;
+    z-index:1;
+}
+
+.container{
+    width:100%;
+    max-width:600px;
+}
+
+/* Title */
+h1{
+    font-size:clamp(2.8rem,8vw,5rem);
+    line-height:1.1;
+    margin-bottom:25px;
+    animation:fadeUp 1.2s ease;
+}
+
+/* Subtitle */
+.subtitle{
+    font-size:clamp(1rem,3.8vw,1.3rem);
+    line-height:1.9;
+    color:#d1d5db;
+    margin-bottom:60px;
+    animation:fadeUp 1.8s ease;
+}
+
+/* Button */
+.start-btn{
+    display:inline-block;
+    padding:18px 50px;
+    background:#ff4d6d;
+    color:white;
+    text-decoration:none;
+    border-radius:60px;
+    font-size:1.1rem;
+    font-weight:600;
+    transition:.3s;
+    box-shadow:0 0 25px rgba(255,77,109,.6);
+    animation:pulse 2s infinite;
+}
+
+.start-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+.footer-text{
+    margin-top:35px;
+    color:#cbd5e1;
+    opacity:0.85;
+    font-size:0.95rem;
+}
+
+/* Animations */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes pulse{
+    0%{
+        box-shadow:0 0 15px rgba(255,77,109,.5);
+    }
+    50%{
+        box-shadow:0 0 40px rgba(255,77,109,1);
+    }
+    100%{
+        box-shadow:0 0 15px rgba(255,77,109,.5);
+    }
+}
+
+/* Mobile Optimization */
+@media (max-width:480px){
+
+    .start-btn{
+        width:100%;
+        max-width:320px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<section class="hero">
+
+    <div class="container">
+
+        <h1>Our Story Begins ❤️</h1>
+
+        <p class="subtitle">
+            Every story has a beginning.<br>
+            Ours started with a simple assalamu alaikum,
+            turned into beautiful memories🫠,
+            and became something truly special💞.
+            <br><br>
+            Before your birthday surprise🥳🎉,
+            I want you to walk through our journey together.💞🫂🎀🫶
+        </p>
+
+        <a href="https://cocradowan-collab.github.io/10/" target="_blank" class="start-btn">
+            Begin Our Story ❤️
+        </a>
+
+        <div class="footer-text">
+            A journey made with love, one memory at a time.
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+const stars = document.getElementById("stars");
+
+for(let i = 0; i < 120; i++){
+
+    const star = document.createElement("div");
+    star.classList.add("star");
+
+    star.style.left = Math.random() * 100 + "%";
+    star.style.top = Math.random() * 100 + "%";
+
+    star.style.animationDelay = Math.random() * 3 + "s";
+
+    stars.appendChild(star);
+}
+</script>
+
+</body>
+</html>
